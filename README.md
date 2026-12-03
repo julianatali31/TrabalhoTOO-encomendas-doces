@@ -434,8 +434,6 @@ Claude Code.
   Factory, State e Strategy se encaixavam neste domínio: Factory para a criação dos
   dois tipos de produto, State para o ciclo de vida da encomenda e Strategy para as
   regras de desconto.
-- **Implementação do código.** Os módulos do pacote `doceria/` e o `main.py` foram
-  escritos a partir dessa arquitetura.
 - **Testes automatizados.** Os 115 testes do diretório `testes/`.
 - **Este README.**
 
