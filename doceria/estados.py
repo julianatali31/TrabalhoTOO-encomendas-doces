@@ -1,33 +1,5 @@
 """Estados da encomenda.  [padrao STATE]
 
-Uma encomenda de doce passa por etapas, e cada etapa permite coisas
-diferentes. Dá para fazer isso com uma string e uns ifs:
-
-    if pedido.status == "novo":
-        pedido.itens.append(item)
-    elif pedido.status == "entregue":
-        raise Exception("pedido ja entregue")
-
-Dois problemas sérios com essa abordagem:
-
-1. A regra fica espalhada. Para saber o que uma encomenda "em producao"
-   aceita, e preciso procurar todos os `if pedido.status` do projeto. A
-   resposta nao esta em nenhum lugar, esta distribuida.
-2. Esquecer um `if` nao da erro. Se um caminho novo altera os itens e
-   ninguem lembrou de checar o status, uma encomenda ja entregue muda de
-   valor em silencio.
-
-O padrao State resolve dando uma classe a cada etapa. A encomenda nao
-pergunta "qual o meu status?" para decidir: ela delega ao objeto de
-estado, e ele decide.
-
-A decisao de projeto mais importante esta na classe base: TODOS os
-metodos recusam por padrao, e cada estado concreto sobrescreve apenas o
-que ele permite. Com isso, esquecer de implementar algo resulta numa
-operacao bloqueada com mensagem clara, nunca numa operacao indevida
-autorizada. Negar por padrao e a escolha segura, e e o mesmo raciocinio
-de uma regra de firewall.
-
 Fluxo:
 
     Novo --confirmar--> EmProducao --marcar_pronto--> Pronto --entregar--> Entregue
@@ -110,12 +82,7 @@ class Novo(EstadoPedido):
         pedido._definir_estrategia(estrategia)
 
     def confirmar(self, pedido: Pedido) -> None:
-        """Aceita a encomenda e reserva os insumos.
-
-        A ordem importa: reserva primeiro, troca o estado depois. Se
-        faltar ingrediente, a reserva levanta excecao e a encomenda fica
-        em "nova", nunca num estado intermediario invalido.
-        """
+    
         pedido._exigir_itens()
         pedido._reservar_insumos()
         pedido._definir_estado(EmProducao())
