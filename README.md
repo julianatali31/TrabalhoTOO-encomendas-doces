@@ -458,3 +458,5 @@ Claude Code.
 > abstração e encapsulamento que eu não entendia antes; por que um sistema pode
 > funcionar e ainda ter modelagem ruim; o que eu precisei estudar para conseguir
 > defender cada decisão deste código; e onde eu discordei ou mudei o que a IA propôs.
+#   T r a b a l h o T O O - e n c o m e n d a s - d o c e s  
+ 
