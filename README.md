@@ -411,8 +411,6 @@ Coisas que o sistema deliberadamente não faz, e por quê.
 ---
 
 ## Detalhamento de Aprendizado
-
-> **PREENCHER COM MINHAS PRÓPRIAS PALAVRAS ANTES DE ENTREGAR.**
 >
 > Material real desta etapa, para eu desenvolver: a diferença entre uma classe que só
 > guarda dados e uma que tem comportamento; por que decidi que a classe base de
@@ -420,13 +418,6 @@ Coisas que o sistema deliberadamente não faz, e por quê.
 > entre `pedido.py` e `estados.py` e a solução com `TYPE_CHECKING`; por que a reserva
 > de insumos tem que vir antes da troca de estado; por que `Receita.consumir()` valida
 > todos os ingredientes antes de baixar o primeiro.
-
-**Dificuldades encontradas:**
-
-**Como resolvi:**
-
-**Principal aprendizado:**
-
 ---
 
 ## Declaração de Uso de IA
@@ -455,7 +446,7 @@ conseguir explicar e defender o sistema inteiro na apresentação.
 
 **Qual foi o meu aprendizado com o uso:**
 
-> **PREENCHER COM MINHAS PRÓPRIAS PALAVRAS.** Pontos para eu desenvolver: o que eu
+> Pontos para eu desenvolver: o que eu
 > entendi sobre abstração e encapsulamento que eu não entendia antes; por que um sistema
 > pode funcionar e ainda ter uma modelagem ruim; o que eu precisei estudar para
 > conseguir defender cada decisão deste código; e onde eu discordei ou mudei o que a IA
