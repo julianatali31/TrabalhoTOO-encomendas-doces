@@ -107,17 +107,7 @@ class DescontoPorQuantidade(EstrategiaDesconto):
 
 
 class CupomValorFixo(EstrategiaDesconto):
-    """Cupom de valor fixo, limitado ao subtotal.
 
-    Esta estrategia ignora a quantidade por completo, e isso e
-    proposital: mostra que o contrato da abstracao e "me diga quanto
-    descontar", nao "faca uma conta com os dois parametros". Uma
-    estrategia que usa so um deles continua valida, e o Pedido nao
-    percebe diferenca.
-
-    O limite existe porque um cupom de R$ 20,00 numa encomenda de
-    R$ 12,00 nao pode gerar troco.
-    """
 
     def __init__(self, valor: Decimal | float | str) -> None:
         self.valor = Decimal(str(valor))
